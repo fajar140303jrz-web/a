@@ -1,6 +1,6 @@
 # Kenapa Dia Pakai Kacamata Hitam Malam-Malam?
 
-- **Jumlah kata:** 133 (naskah saja, tanpa judul)
+- **Jumlah kata:** 135 (naskah saja, tanpa judul)
 - **Durasi:** sekitar 1 menit
 
 ## Naskah
@@ -27,11 +27,11 @@ Akhirnya, Pak Slamet dituntun warga. Giliran Bu Tini, kacamatanya dia tarik.
 
 Ternyata matanya bengkak sebelah.
 
-Pak Slamet bisik, "Bintitan, Bu. Kalau kelihatan, dibilang habis ngintip."
+Pak Slamet bisik, "Bintitan, Bu. Kalau kelihatan, nanti dibilang habis ngintip."
 
 Bu Tini ketawa, terus bilang, "Makanya, jangan suka ngintip!"
 
-Besoknya, brak! Bu Tini nabrak tiang, pakai kacamata hitam.
+Besoknya, brak! Bu Tini juga nabrak tiang, pakai kacamata hitam.
 
 Pak Slamet tanya, "Habis ngintip siapa, Bu?"
 
