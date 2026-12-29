@@ -7,7 +7,7 @@
 
 Brak! Pak Slamet nabrak tiang listrik.
 
-Jam sembilan malam, dia ronda pakai kacamata hitam.
+Malam-malam, dia ronda pakai kacamata hitam.
 
 Bu Tini lapor ke Pak RT, "Larang, Pak! Nanti nabrak lagi!"
 
@@ -15,25 +15,23 @@ Pak RT jawab, "Yang nabrak dia, yang benjol juga dia. Mau dilarang gimana?"
 
 Bu Tini penasaran. Tiap malam ngintip dari gorden.
 
-Pak Slamet nabrak gerobak, terus bilang, "Maaf, Bu."
+Pak Slamet lewat, nabrak gerobak, terus bilang, "Maaf, Bu."
 
-Bu Tini bisik ke Pak Joko, "Matiin lampu gangnya. Pasti dilepas."
+Bu Tini bisik ke Pak Joko, "Matiin lampu gangnya. Pasti kacamatanya dilepas."
 
-Lampunya mati. Byur! Pak Joko masuk got.
+Lampunya mati. Byur! Pak Joko teriak dari got.
 
-Pak Slamet tanya, "Kok teriak, Pak? Dari tadi memang gelap."
+Pak Slamet tanya, "Kok teriak, Pak? Saya dari tadi gelap-gelapan."
 
-Akhirnya, warga gantian nuntun. Giliran Bu Tini, kacamatanya ditarik.
+Akhirnya, Pak Slamet dituntun warga. Giliran Bu Tini, kacamatanya dia tarik.
 
-Matanya bengkak sebelah.
+Ternyata matanya bengkak sebelah.
 
 Pak Slamet bisik, "Bintitan, Bu. Kalau kelihatan, dibilang habis ngintip."
 
-Bu Tini ketawa paling kencang, terus bilang, "Makanya, jangan suka ngintip!"
+Bu Tini ketawa, terus bilang, "Makanya, jangan suka ngintip!"
 
-Besoknya, brak! Bu Tini nabrak tiang yang sama.
-
-Pakai kacamata hitam.
+Besoknya, brak! Bu Tini nabrak tiang, pakai kacamata hitam.
 
 Pak Slamet tanya, "Habis ngintip siapa, Bu?"
 
