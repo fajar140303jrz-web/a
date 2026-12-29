@@ -1,6 +1,6 @@
 # Kenapa Dia Pakai Kacamata Hitam Malam-Malam?
 
-- **Jumlah kata:** 135 (naskah saja, tanpa judul)
+- **Jumlah kata:** 133 (naskah saja, tanpa judul)
 - **Durasi:** sekitar 1 menit
 
 ## Naskah
@@ -11,7 +11,7 @@ Malam-malam, dia ronda pakai kacamata hitam.
 
 Bu Tini lapor ke Pak RT, "Larang, Pak! Nanti nabrak lagi!"
 
-Pak RT jawab, "Yang nabrak dia, yang benjol juga dia. Mau dilarang gimana?"
+Pak RT jawab, "Biarin, Bu. Kalau dia ngambek, siapa yang ronda?"
 
 Bu Tini penasaran. Tiap malam ngintip dari gorden.
 
