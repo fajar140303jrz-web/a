@@ -1,13 +1,13 @@
 # Kenapa Dia Pakai Kacamata Hitam Malam-Malam?
 
-- **Jumlah kata:** 134 (naskah saja, tanpa judul)
+- **Jumlah kata:** 135 (naskah saja, tanpa judul)
 - **Durasi:** sekitar 1 menit
 
 ## Naskah
 
 Brak! Pak Slamet nabrak tiang listrik.
 
-Jam sembilan malam, dia pakai kacamata hitam.
+Jam sembilan malam, dia ronda pakai kacamata hitam.
 
 Bu Tini bilang, "Pak RT, suruh lepas!"
 
@@ -23,18 +23,18 @@ Lampunya mati. Byur! Pak Joko masuk got.
 
 Pak Slamet tanya, "Kok teriak, Pak? Dari tadi memang gelap."
 
-Akhirnya, Pak Slamet dituntun warga.
+Akhirnya, warga gantian nuntun. Giliran Bu Tini, kacamatanya dia tarik.
 
-Di tikungan, kacamatanya jatuh. Matanya bengkak sebelah.
-
-Bu Tini tanya, "Itu kenapa?"
+Matanya bengkak sebelah.
 
 Pak Slamet bisik, "Bintitan, Bu. Kalau kelihatan, pasti dibilang habis ngintip."
 
 Bu Tini ketawa paling kencang, terus bilang, "Makanya, jangan suka ngintip!"
 
-Besoknya, Bu Tini ke warung pakai kacamata hitam.
+Besoknya, brak! Bu Tini nabrak tiang yang sama.
 
-Pak Slamet bilang, "Awas tiang, Bu."
+Pakai kacamata hitam.
+
+Pak Slamet tanya, "Habis ngintip siapa, Bu?"
 
 Jadi gitu.
